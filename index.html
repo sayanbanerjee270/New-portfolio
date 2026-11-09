@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Your Name | root@portfolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=Unbounded:wght@500;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="rain" aria-hidden="true"></canvas>
+<div id="boot" role="status" aria-label="Loading"></div>
+
+<nav><div class="wrap">
+  <span class="ps">visitor@portfolio:~$</span>
+  <a href="#about">about</a><a href="#education">education</a><a href="#projects">projects</a><a href="#skills">skills</a><a href="#profiles">profiles</a><a href="#contact">contact</a>
+</div></nav>
+
+<header class="wrap hero">
+  <div class="hi">$ whoami</div>
+  <h1 class="glitch" data-t="Your Name" id="name">Your Name</h1>
+  <div class="role"><span id="typed"></span><span class="caret"></span></div>
+  <div class="term">
+    <div class="bar">interactive shell (type help)</div>
+    <div class="out" id="out">Type <em>help</em> to see what you can run.</div>
+    <label>&gt;<input id="cmd" autocomplete="off" spellcheck="false" aria-label="Terminal command"></label>
+  </div>
+</header>
+
+<main class="wrap">
+<section id="about"><h2 class="reveal">about</h2>
+  <div class="about reveal">
+    <div class="photo"><img alt="Portrait of Your Name" src="photo.jpeg"></div>
+    <div>
+      <p>I write software because I like turning a vague problem into something that runs. A broken build at 2 a.m. taught me more than any lecture, and I have been chasing that feeling since.</p>
+      <p>I am a 2nd year CSE student and developer building full-stack apps and solving algorithm problems on the side. I care about clean architecture, readable code, and shipping things people can actually open and use.</p>
+      <p>Right now I am looking for [internship / full-time / open-source] work where I can learn fast and own real features.</p>
+      <div class="facts"><span><b>based in</b> Asansol</span><span><b>focus</b> backend, web, DSA</span><span><b>status</b> open to work</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="education"><h2 class="reveal">education</h2>
+  <div class="gitlog reveal">
+
+    <article class="commit reveal">
+      <i class="node"></i>
+      <div class="hash">commit 7f3a9c2 <span class="br">(HEAD -> college)</span></div>
+      <h3>B.Tech in Computer Science</h3>
+      <p class="sub">Haldia Institute of Technology, Haldia | 2025 to 2029</p>
+      <div class="grade"><span class="gv" data-count="9.33" data-dec="1">9.33</span><span class="gm">/ 10 CGPA so far</span><i class="gbar"><b style="--w:93%"></b></i></div>
+      <p>Key subjects: Data Structures, Operating Systems, DBMS, Computer Networks.</p>
+    </article>
+
+    <article class="commit reveal">
+      <i class="node"></i>
+      <div class="hash">commit 2b81d4e <span class="br">(higher-secondary)</span></div>
+      <h3>Higher Secondary (Class 12), Science</h3>
+      <p class="sub">Kashinath Lahiri Public School, CBSE | 2023-2024</p>
+      <div class="grade"><span class="gv" data-count="90.0" data-dec="1">90.0</span><span class="gm">percent</span><i class="gbar"><b style="--w:90.0%"></b></i></div>
+      <p>Subjects: Physics, Chemistry, Mathematics, Computer Science.</p>
+    </article>
+
+    <article class="commit reveal">
+      <i class="node"></i>
+      <div class="hash">commit a90c1f5 <span class="br">(secondary)</span></div>
+      <h3>Secondary (Class 10)</h3>
+      <p class="sub">DAV Public School Madhukunda, CBSE | 2021-2022</p>
+      <div class="grade"><span class="gv" data-count="98" data-dec="0">98</span><span class="gm">percent</span><i class="gbar"><b style="--w:98%"></b></i></div>
+      <p>Athlete,Topper</p>
+    </article>
+
+  </div>
+</section>
+
+<section id="projects"><h2 class="reveal">projects</h2>
+  <article class="proj reveal">
+    <h3>Project One</h3><p class="sub">Blog application</p>
+    <p>What it does, who uses it, and the result (for example: cut page load by 40%, 500 users, 120 stars).</p>
+<!-- <pre class="arch">client (React) ──REST──▶ API (Node/Express) ──▶ PostgreSQL
+                              └──▶ Redis cache</pre> -->
+    <div class="tags"><span>React</span><span>Node.js</span><span>PostgreSQL</span><span>Redis</span></div>
+    <div class="links"><a class="btn" href="https://tsp-blog-project-frontend-laa64tpea-sb-93a3.vercel.app" target="_blank" rel="noopener">live demo</a><a class="btn alt" href="https://github.com/sayanbanerjee270/TSP-blog-project" target="_blank" rel="noopener">source code</a></div>
+  </article>
+  <article class="proj reveal">
+    <h3>Project Two</h3><p class="sub">URL shortener</p>
+    <p>Helps to short long urls into short ones</p>
+    <div class="tags"><span>HTML</span><span>CSS</span><span>JS</span><span>Mongodb</span></div>
+    <div class="links"><a class="btn" href="https://url-shortener-sb-93a3.vercel.app/" target="_blank" rel="noopener">live demo</a><a class="btn alt" href="https://github.com/sayanbanerjee270/url-shortener" target="_blank" rel="noopener">source code</a></div>
+  </article>
+  <article class="proj reveal">
+    <h3>Project Three</h3><p class="sub">Chess game</p>
+    <p>Just a normal chess game</p>
+<!-- <pre class="arch">static front end ──▶ serverless functions ──▶ Firebase</pre> -->
+    <div class="tags"><span>Next.js</span><span>Firebase</span><span>Tailwind</span></div>
+    <div class="links"><a class="btn" href="https://sayanbanerjee270.github.io/chess-game/" target="_blank" rel="noopener">live demo</a><a class="btn alt" href="https://github.com/sayanbanerjee270/chess-game" target="_blank" rel="noopener">source code</a></div>
+  </article>
+</section>
+
+<section id="skills"><h2 class="reveal">skills</h2>
+  <div class="sk reveal" id="skgrid"></div>
+</section>
+
+<section id="profiles"><h2 class="reveal">profiles and resume</h2>
+  <div class="prof reveal">
+    <a href="https://leetcode.com/u/sb_270" target="_blank" rel="noopener">LeetCode<small>problems and contests</small></a>
+    <a href="https://www.codechef.com/users/sayan_270" target="_blank" rel="noopener">Codechef<small>problems and contests</small></a>
+    <a href="https://codeforces.com/profile/sb18_270" target="_blank" rel="noopener">Codeforces<small>rated rounds</small></a>
+    <a href="https://codolio.com/profile/sb_270" target="_blank" rel="noopener">Codolio<small>all stats in one place</small></a>
+    <a href="https://github.com/sayanbanerjee270" target="_blank" rel="noopener">GitHub<small>code and contributions</small></a>
+  </div>
+  <div class="resume reveal"><a class="btn" href="resume.pdf" download="Your_Name_Resume.pdf">download resume (PDF)</a><span style="color:var(--dim)">Last updated: add date</span></div>
+</section>
+
+<section id="contact"><h2 class="reveal">contact</h2>
+  <form id="cf" class="reveal">
+    <label>Your name<input name="name" required maxlength="80"></label>
+    <label>Your email<input name="email" type="email" required maxlength="120"></label>
+    <label>Message<textarea name="message" required maxlength="3000"></textarea></label>
+    <input class="hp" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true">
+    <div><button class="btn" type="submit" id="send">send message</button></div>
+    <div id="status" role="status"></div>
+  </form>
+  <div class="soc reveal">
+    <a href="https://www.linkedin.com/in/sayan-banerjee-075120343/" target="_blank" rel="noopener">LinkedIn</a>
+    <a href="https://github.com/sayanbanerjee270" target="_blank" rel="noopener">GitHub</a>
+    <a href="https://x.com/Baner38710Sayan" target="_blank" rel="noopener">X (@yourhandle)</a>
+    <a href="mailto:sayanb3018@gmail.com">sayanbanerjee</a>
+  </div>
+</section>
+</main>
+<footer class="wrap">exit 0. Built by hand in one HTML file. Type <b style="color:var(--amber)">sudo hire me</b> in the shell above.</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
